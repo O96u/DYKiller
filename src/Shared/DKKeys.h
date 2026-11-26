@@ -18,6 +18,8 @@
 // 首页、朋友页、好友聊天页、搜索页、其他用户作品页统一由这一个开关控制。
 static NSString *const DKKeyVideoFullscreen = @"DYKillerVideoFullscreen";
 static NSString *const DKKeyBlockFeedNowPlaying = @"DYKillerBlockFeedNowPlaying";
+// 默认倍速：单选下标，0 跟随抖音，其余档位见 DKDefaultPlaybackSpeed.xm。
+static NSString *const DKKeyDefaultPlaybackSpeed = @"DYKillerDefaultPlaybackSpeed";
 
 #pragma mark - 功能组：评论区
 
